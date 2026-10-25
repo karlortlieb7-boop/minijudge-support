@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "B6484A35YA.app.rork.k066v60o75yk4uorx4ll7",
+        "paths": ["/auth/confirm-email"]
+      }
+    ]
+  }
+}
