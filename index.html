@@ -19,12 +19,17 @@
     h2 { font-size:20px; margin:0 0 10px; }
     p { margin:8px 0; }
     a { color:var(--gold); text-underline-offset:3px; }
+    a:focus-visible { outline:3px solid #fff; outline-offset:4px; border-radius:3px; }
+    .skip-link { position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden; }
+    .skip-link:focus-visible { left:16px; top:12px; width:auto; height:auto; padding:10px 14px; background:#fff; color:#111; z-index:10; }
+    p, a { overflow-wrap:anywhere; }
     .button { display:inline-block; margin-top:12px; border-radius:999px; padding:10px 17px; background:var(--gold); color:#17130b; font-weight:700; text-decoration:none; }
     footer { padding-top:18px; color:var(--muted); font-size:13px; text-align:center; }
   </style>
 </head>
 <body>
-  <main>
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <main id="content">
     <header>
       <div class="mark" aria-hidden="true"></div>
       <h1>MiniJudge Support</h1>
