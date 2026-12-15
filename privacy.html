@@ -15,11 +15,16 @@
     h2 { margin-top:28px; font-size:21px; }
     p, li { color:var(--muted); }
     a { color:var(--gold); text-underline-offset:3px; }
+    a:focus-visible { outline:3px solid #fff; outline-offset:4px; border-radius:3px; }
+    .skip-link { position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden; }
+    .skip-link:focus-visible { left:16px; top:12px; width:auto; height:auto; padding:10px 14px; background:#fff; color:#111; z-index:10; }
+    p, li { overflow-wrap:anywhere; }
     footer { margin-top:36px; font-size:13px; }
   </style>
 </head>
 <body>
-  <main>
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <main id="content" tabindex="-1">
     <h1>MiniJudge Privacy Policy</h1>
     <p>Effective December 13, 2026</p>
     <p>MiniJudge lets you photograph your painted miniatures and receive a structured evaluation of your work. This policy explains what information we collect, how we use it, and the choices you have.</p>
