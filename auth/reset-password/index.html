@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://ovlwupsqzyjeoqxdjfvh.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Reset your MiniJudge password</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js" defer></script>
+  <script src="./recovery.bundle.js" defer></script>
+</head>
+<body>
+  <main class="panel" aria-labelledby="page-title">
+    <div class="brand-mark" aria-hidden="true"></div>
+    <p class="eyebrow">MINIJUDGE ACCOUNT</p>
+    <h1 id="page-title">Reset your password</h1>
+    <p id="page-status" class="status" role="status" aria-live="polite" aria-atomic="true">Checking your secure recovery link…</p>
+
+    <section id="password-section" hidden aria-labelledby="password-heading">
+      <h2 id="password-heading">Choose a new password</h2>
+      <p class="instructions">Enter and confirm your new password. Your recovery link is used only on this page.</p>
+      <form id="password-form" novalidate>
+        <div class="field">
+          <label for="new-password">New password</label>
+          <input id="new-password" name="new-password" type="password" autocomplete="new-password" required aria-describedby="password-help">
+        </div>
+        <p id="password-help" class="field-help">Use a password that meets MiniJudge’s password requirements.</p>
+        <div class="field">
+          <label for="confirm-password">Confirm new password</label>
+          <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" required>
+        </div>
+        <p id="password-error" class="form-message error" role="alert" hidden></p>
+        <button id="save-password" class="primary" type="submit">Save new password</button>
+      </form>
+    </section>
+
+    <section id="retry-section" hidden aria-labelledby="retry-heading">
+      <h2 id="retry-heading">Request a new recovery link</h2>
+      <p class="instructions">Enter the email address for your MiniJudge account. If it can receive a recovery email, we’ll send a fresh link.</p>
+      <form id="recovery-form" novalidate>
+        <div class="field">
+          <label for="account-email">Email address</label>
+          <input id="account-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+        </div>
+        <p id="recovery-error" class="form-message error" role="alert" hidden></p>
+        <p id="recovery-status" class="form-message" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+        <button id="send-recovery" class="primary" type="submit">Send recovery email</button>
+      </form>
+    </section>
+
+    <section id="success-section" hidden aria-labelledby="success-heading">
+      <h2 id="success-heading" tabindex="-1">Password updated</h2>
+      <p class="instructions">Your password has been changed. Return to MiniJudge and sign in with your email and new password.</p>
+    </section>
+
+    <p id="retry-session-row" class="retry-row" hidden><button id="retry-session" class="secondary" type="button">Try link again</button></p>
+    <a class="open-app" href="rork-app://studio">Return to MiniJudge</a>
+    <p class="footnote">If MiniJudge does not open, switch back to it from the app switcher.</p>
+  </main>
+  <noscript><p class="noscript">JavaScript is required to verify a recovery link securely. Return to MiniJudge and request a new password recovery email.</p></noscript>
+</body>
+</html>

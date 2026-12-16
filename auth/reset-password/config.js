@@ -1,0 +1,1 @@
+globalThis.__MINIJUDGE_RECOVERY_CONFIG__ = Object.freeze({"url":"https://ovlwupsqzyjeoqxdjfvh.supabase.co","publishableKey":"sb_publishable_sjLGfuNee3ggYd1oG6hf-g_CDZcmqsi","redirectTo":"https://support.summit-distributions.com/auth/reset-password"});
